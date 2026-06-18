@@ -1,0 +1,55 @@
+{
+  "goalTitle": {
+    "type": "text",
+    "label": "Goal Title",
+    "value": "Follower Goal"
+  },
+  "totalHearts": {
+    "type": "number",
+    "label": "Total Hearts",
+    "value": 25
+  },
+  "startAmount": {
+    "type": "number",
+    "label": "Fallback Start Amount",
+    "value": 0
+  },
+  "targetAmount": {
+    "type": "number",
+    "label": "Manual Target Amount",
+    "value": 25
+  },
+  "goalStep": {
+    "type": "number",
+    "label": "Goal Step",
+    "value": 25
+  },
+  "autoAdvanceGoal": {
+    "type": "dropdown",
+    "label": "Auto Advance Goal",
+    "value": "true",
+    "options": {
+      "true": "Yes - use next multiple of Goal Step",
+      "false": "No - use Manual Target Amount"
+    }
+  },
+  "filledHeartUrl": {
+    "type": "text",
+    "label": "Filled Heart Image URL",
+    "value": "https://cdn.streamlabs.com/users/84493668/library/hc-heart_yUlArF.png"
+  },
+  "useEmptyImage": {
+    "type": "dropdown",
+    "label": "Use Empty Heart Image",
+    "value": "false",
+    "options": {
+      "false": "No - use outline text heart",
+      "true": "Yes - use image URL below"
+    }
+  },
+  "emptyHeartUrl": {
+    "type": "text",
+    "label": "Empty Heart Image URL",
+    "value": ""
+  }
+}
